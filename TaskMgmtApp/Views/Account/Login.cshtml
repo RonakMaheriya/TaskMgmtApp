@@ -1,0 +1,8 @@
+﻿@model TaskMgmtApp.ViewModels.LoginVm
+
+<form asp-action="Login" method="post">
+    <input asp-for="Username" class="form-control" />
+    <input asp-for="Password" type="password" class="form-control" />
+    <input asp-for="RememberMe" type="checkbox" /> Remember Me
+    <button type="submit" class="btn btn-primary">Login</button>
+</form>
